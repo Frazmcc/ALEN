@@ -1,131 +1,131 @@
 {
   "source": "https://celestrak.org/NORAD/elements/gp.php",
-  "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+  "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
   "licenceNote": "Public orbital elements from CelesTrak; respect usage policy.",
   "groups": {
     "last-30-days": {
       "count": 181,
-      "medianEpochAgeDays": 0.508,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.754,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "stations": {
       "count": 18,
-      "medianEpochAgeDays": 0.526,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.641,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "visual": {
       "count": 156,
-      "medianEpochAgeDays": 0.625,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.477,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "starlink": {
       "count": 11183,
-      "medianEpochAgeDays": 0.764,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.647,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "oneweb": {
       "count": 651,
-      "medianEpochAgeDays": 0.745,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.658,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "kuiper": {
       "count": 427,
-      "medianEpochAgeDays": 0.768,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.686,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "gnss": {
       "count": 154,
-      "medianEpochAgeDays": 0.82,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.681,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "weather": {
       "count": 75,
-      "medianEpochAgeDays": 0.358,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.382,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "earth-resources": {
       "count": 167,
-      "medianEpochAgeDays": 0.355,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.362,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "science": {
       "count": 45,
-      "medianEpochAgeDays": 0.38,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.414,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "amateur": {
       "count": 99,
-      "medianEpochAgeDays": 0.412,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.4,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "geo": {
       "count": 554,
-      "medianEpochAgeDays": 0.435,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.395,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "military": {
       "count": 45,
-      "medianEpochAgeDays": 0.372,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.597,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "cubesat": {
       "count": 85,
-      "medianEpochAgeDays": 0.483,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.568,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "fengyun-1c-debris": {
       "count": 1990,
-      "medianEpochAgeDays": 0.903,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.972,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "iridium-33-debris": {
-      "count": 110,
-      "medianEpochAgeDays": 0.882,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "count": 109,
+      "medianEpochAgeDays": 0.98,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "cosmos-2251-debris": {
       "count": 582,
-      "medianEpochAgeDays": 0.795,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 0.877,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     },
     "cosmos-1408-debris": {
       "count": 2,
-      "medianEpochAgeDays": 0.806,
-      "fetchedAt": "2026-11-29T06:33:38.604247+00:00",
+      "medianEpochAgeDays": 1.053,
+      "fetchedAt": "2026-11-29T12:28:11.698794+00:00",
       "source": "celestrak_omm",
       "legacyTleLimited": false
     }
